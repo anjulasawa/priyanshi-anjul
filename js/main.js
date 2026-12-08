@@ -1,11 +1,11 @@
 /* EDIT ME: celebration details (placeholders until you confirm dates, times, colours) */
 var FEST=[
- {k:'haldi',n:'HALDI',d:'8TH',m:'Feb 2027, Monday',t:'11:00 am onwards',v:'at Rameshwaram,<br>Bhilwara',
-  tx:'Join us for a bright and joyful haldi morning filled with turmeric, tradition and smiles',c:['#d6336c','#f2a900','#1f9bb0'],cn:'Rajasthani and Braj'},
- {k:'sangeet',n:'SANGEET',d:'9TH',m:'Feb 2027, Tuesday',t:'7:00 pm onwards',v:'at Rameshwaram,<br>Bhilwara',
-  tx:'A night of song, dance, laughter and unforgettable memories',c:['#0f7a5c','#b3204a','#2a4a9c'],cn:'Jewel tones'},
- {k:'vivah',n:'SHUBH VIVAH',d:'10TH',m:'Feb 2027, Wednesday',t:'Baraat · 7:00 pm onwards',v:'at Rameshwaram,<br>Bhilwara',
-  tx:'Join us for a lively wedding evening as the baraat arrives and the varmala marks the beginning of a beautiful journey together',c:['#f0c3cc','#b9d3ea','#cdbfe6'],cn:'Royal pastels'}
+ {k:'haldi',n:'BRAJ UTSAV',d:'9TH',m:'Feb 2027, Tuesday',t:'11:00 am onwards',v:'at Rameshwaram,<br>Bhilwara',
+  tx:'Showering the couple with baskets of fresh flower petals to the soulful tunes of Braj bhajans inspired by Vrindavan and Barsana',c:['#d6336c','#f2a900','#1f9bb0'],cn:'Rajasthani and Braj'},
+ {k:'sangeet',n:'NACHDE ने SAARE',d:'9TH',m:'Feb 2027, Tuesday',t:'7:00 pm onwards',v:'at Rameshwaram,<br>Bhilwara',
+  tx:'A vibrant pre-wedding celebration from both side families and friends with song, dance, laughter and unforgettable memories',c:['#0f7a5c','#b3204a','#2a4a9c'],cn:'Jewel tones'},
+ {k:'vivah',n:'Together forever, starting tonight',d:'10TH',m:'Feb 2027, Wednesday',t:'6:30 pm onwards',v:'at Rameshwaram,<br>Bhilwara',
+  tx:'Grateful for your love and blessings, we warmly invite you to an evening honoring our marriage',c:['#f0c3cc','#b9d3ea','#cdbfe6'],cn:'Royal pastels'}
 ];
 var ART={
  haldi:'<img class="art" style="right:0;top:0;width:40cqw" src="assets/roses.jpg" alt=""><img class="art" style="right:0;bottom:0;width:85cqw" src="assets/umbrella.jpg" alt="">',
