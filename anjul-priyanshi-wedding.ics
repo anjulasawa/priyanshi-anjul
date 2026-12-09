@@ -10,7 +10,7 @@ DTSTART:20270210T133000Z
 DTEND:20270210T173000Z
 SUMMARY:Anjul & Priyanshi Wedding
 LOCATION:Rameshwaram\, Bhilwara\, Rajasthan
-DESCRIPTION:Wedding of Anjul and Priyanshi. Shubh Vivah: baraat 7:00 pm onwards.
+DESCRIPTION:Wedding of Anjul and Priyanshi is on 9th and 10th February.
 BEGIN:VALARM
 TRIGGER:-P5D
 ACTION:DISPLAY
