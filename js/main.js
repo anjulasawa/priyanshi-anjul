@@ -1,14 +1,18 @@
 /* EDIT ME: celebration cards. Each card = background image + text (HTML). */
-function ev(lb,tt,dt,ds){return '<div class="t-lb">'+lb+'</div><div class="t-tt">'+tt+'</div><div class="t-dt">'+dt+'</div><div class="t-ds">'+ds+'</div>'}
+function ev(lb,tt,dt,ds){return (lb?'<div class="t-lb">'+lb+'</div>':'')+'<div class="t-tt">'+tt+'</div><div class="t-dt">'+dt+'</div><div class="t-ds">'+ds+'</div>'}
 var FEST=[
- {k:'haldi',n:'Braj Utsav',bg:'assets/bg-braj.jpg',top:40,
+ {k:'kalash',n:'Vinayak Sthapana and Mangal Kalash',bg:'assets/bg-kalash.jpg',top:40,
+  html:ev('Lord Ganesha’s Blessings','Vinayak Sthapana','08 Feb 2027 · 04:15 PM','Invoking the remover of obstacles to bless this union with endless joy, prosperity, and harmony')+'<div class="t-hr"></div>'+ev('Rajasthani small rituals,<br>big blessing','Mangal Kalash','09 Feb 2027 · 09:15 AM','A vessel of auspicious beginnings, overflowing with love, harmony, and good fortune')},
+  {k:'haldi',n:'Braj Utsav',bg:'assets/bg-braj.jpg',top:40,
   html:ev('Strings of Vrindavan','Braj Utsav','09 Feb 2027<br>11:30 AM','Showering the couple with baskets of fresh flower petals to the soulful tunes of Braj bhajans inspired by Vrindavan and Barsana')},
- {k:'sangeet',n:'Nachde ने Saare',bg:'assets/bg-nachde.jpg',top:34,
-  html:ev('Night written in the Stars','Nachde ने Saare','09 Feb 2027<br>07:00 PM','A vibrant pre-wedding celebration from bride and groom’s families and friends')},
+ {k:'mayra',n:'Pihar <span class="hi">की</span> Pehchan',bg:'assets/bg-mayra.jpg',top:40,
+  html:ev('Brother’s Love<br>and Sister’s Pride','Pihar <span class="hi">की</span> Pehchan','09 Feb 2027<br>03:15 PM','Woven with heritage, warmth, and maternal blessings, where sibling love meets family tradition.')},
+  {k:'sangeet',n:'Nachde <span class="hi">ने</span> Saare',bg:'assets/bg-nachde.jpg',top:34,
+  html:ev('Night written in the Stars','Nachde <span class="hi">ने</span> Saare','09 Feb 2027<br>07:00 PM','A night dipped in rhythm, lights & everlasting love from bride and groom’s families and friends')},
  {k:'pheras',n:'Baarat Nikasi and Wedding Pheras',bg:'assets/bg-pheras.jpg',top:34,
-  html:ev('The Royal Arrival','Baarat Nikasi','10 Feb 2027 · 08:15 AM','A joyful journey on Ghodi, moving towards love, blessings and a brand new beginning')+'<div class="t-hr"></div>'+ev('The Final Vows','Wedding Pheras','10 Feb 2027 · 12:15 PM','7 rounds around the ‘Agni’ which represents a specific vow covering food, health, wealth, love, children, long life and eternal friendship')},
+  html:ev('The Royal Arrival','Baarat Nikasi','10 Feb 2027 · 08:15 AM','A joyful journey on Ghodi, moving towards love, blessings and a brand new beginning')+'<div class="t-hr"></div>'+ev('The Final Vows,<br>Wedding Pheras','The Sacred Seven','10 Feb 2027 · 12:15 PM','7 rounds around the ‘Agni’ which represents a specific vow covering food, health, wealth, love, children, long life and eternal friendship')},
  {k:'reception',n:'The Grand Celebration',bg:'assets/bg-grand.jpg',top:36,
-  html:ev('Together forever, starting tonight','The Grand Celebration','10 Feb 2027 · 06:30 PM onwards','Grateful for your love and blessings, we warmly invite you to an evening honoring our marriage')}
+  html:ev('Together forever, starting tonight','Evening of Bliss','10 Feb 2027 · 06:30 PM onwards','Grateful for your love and blessings, we warmly invite you to an evening honoring our marriage')}
 ];
 function fcHTML(f){return '<img class="bgi" src="'+f.bg+'" alt=""><div class="x" style="top:'+f.top+'cqw;left:0;right:0;padding:0 14cqw;gap:0">'+f.html+'</div>'}
 var $=function(s){return document.querySelector(s)};
