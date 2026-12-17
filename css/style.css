@@ -106,16 +106,33 @@ a:focus-visible,button:focus-visible,.fcw:focus-visible,.ph:focus-visible,.scrol
 
 .fc .bgi{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .th-haldi{--c1:#b4660a;--c2:#4a3410}.th-sangeet{--c1:#6fe3b5;--c2:#fff}.th-mayra{--c1:#a8651a;--c2:#3e2a14}.th-pheras{--c1:#a8651a;--c2:#3e2a14}.th-reception{--c1:#e9c46a;--c2:#fff}
-.fc .t-lb{font-size:4cqw;letter-spacing:.2em;color:var(--c1);line-height:1.5;margin-bottom:2cqw}
+.fc .t-lb{font-size:5cqw;letter-spacing:.2em;color:var(--c1);line-height:1.5;margin-bottom:2cqw}
 .fc .t-tt{font-family:"Cormorant Garamond","Tiro Devanagari Hindi",serif;font-style:italic;font-weight:500;font-size:13.5cqw;line-height:1.05;color:var(--c1);margin-bottom:4cqw}
 .fc .t-dt{font-size:5.7cqw;line-height:1.4;color:var(--c2)}
-.fc .t-ds{font-size:4.2cqw;line-height:1.5;color:var(--c2);margin-top:3cqw}
+.fc .t-ds{font-size:5.2cqw;line-height:1.5;color:var(--c2);margin-top:3cqw}
 .fc .t-hr{width:30cqw;height:1px;background:var(--c1);opacity:.5;margin:3cqw 0 2.5cqw}
-.th-haldi .t-ds{margin-left:6cqw}
-.th-pheras .t-lb{font-size:3.5cqw;margin-bottom:-1cqw}.th-pheras .t-tt{font-size:11.2cqw;margin-bottom:2cqw}.th-pheras .t-dt{font-size:5.1cqw}.th-pheras .t-ds{font-size:4.0cqw;margin-top:1.5cqw}
+/* HALDI (Braj Utsav) - edit only this card */
+.th-haldi .t-lb{font-size:5cqw;letter-spacing:.2em;margin-bottom:2cqw}
+.th-haldi .t-tt{font-size:13.5cqw;margin-bottom:4cqw}
+.th-haldi .t-dt{font-size:6.2cqw}
+.th-haldi .t-ds{font-size:4.4cqw;margin-top:3cqw;margin-left:6cqw}
+
+/* SANGEET (Nachde ने Saare) - edit only this card */
+.th-sangeet .t-lb{font-size:4.7cqw;letter-spacing:.2em;margin-bottom:2cqw}
+.th-sangeet .t-tt{font-size:13.5cqw;margin-bottom:4cqw}
+.th-sangeet .t-dt{font-size:6.2cqw}
+.th-sangeet .t-ds{font-size:4.4cqw;margin-top:3cqw}
+
+/* MAYRA (Pihar Pehchan) - edit only this card */
+.th-mayra .t-lb{font-size:4.7cqw;letter-spacing:.2em;margin-bottom:2cqw}
+.th-mayra .t-tt{font-size:13.5cqw;margin-bottom:4cqw}
+.th-mayra .t-dt{font-size:6.2cqw}
+.th-mayra .t-ds{font-size:4.5cqw;margin-top:3cqw}
+
+.th-pheras .t-lb{font-size:4.4cqw;margin-bottom:-1cqw}.th-pheras .t-tt{font-size:11.2cqw;margin-bottom:2cqw}.th-pheras .t-dt{font-size:6.2cqw}.th-pheras .t-ds{font-size:4.2cqw;margin-top:1.5cqw}
 /* .th-mayra .t-tt,.th-reception .t-tt{text-shadow:0scqw 1.2cqw rgba(0,0,0,.35)} */
 .th-sangeet .t-tt,.th-reception .t-tt{text-shadow:0cqw 1.2cqw rgba(0,0,0,.35)}
-.th-reception .t-lb{font-size:3.7cqw;letter-spacing:.18em;margin-bottom:1.5cqw}.th-reception .t-tt{font-size:13.0cqw;margin-bottom:3cqw}.th-reception .t-dt{font-size:5.0cqw}.th-reception .t-ds{font-size:3.7cqw;margin-top:2cqw}
+.th-reception .t-lb{font-size:3.7cqw;letter-spacing:.18em;margin-bottom:1.5cqw}.th-reception .t-tt{font-size:13.0cqw;margin-bottom:3cqw}.th-reception .t-dt{font-size:6.5cqw}.th-reception .t-ds{font-size:3.8cqw;margin-top:2cqw}
 
 .cdt{font-style:italic;font-size:5cqw;margin:7cqw 0 4cqw;color:var(--ink)}
 .cd{display:grid;grid-template-columns:repeat(2,30cqw);gap:3cqw;justify-content:center}
@@ -124,7 +141,7 @@ a:focus-visible,button:focus-visible,.fcw:focus-visible,.ph:focus-visible,.scrol
 .cd span{font-size:3cqw;letter-spacing:.2em;text-transform:uppercase}
 
 .th-kalash{--c1:#a8651a;--c2:#3e2a14}
-.th-kalash .t-lb{font-size:4.0cqw;margin-bottom:1cqw}.th-kalash .t-tt{font-size:10.4cqw;margin-bottom:2cqw}.th-kalash .t-dt{font-size:4.4cqw}.th-kalash .t-ds{font-size:3.4cqw;margin-top:1.5cqw}
+.th-kalash .t-lb{font-size:5.0cqw;margin-bottom:1cqw}.th-kalash .t-tt{font-size:10.4cqw;margin-bottom:2cqw}.th-kalash .t-dt{font-size:5.5cqw}.th-kalash .t-ds{font-size:4.0cqw;margin-top:1.5cqw}
 
 .th-mayra{--c1:#a8651a;--c2:#3e2a14}
 
@@ -132,4 +149,11 @@ a:focus-visible,button:focus-visible,.fcw:focus-visible,.ph:focus-visible,.scrol
 
 .nm.bn{font-family:"Cinzel",serif;font-weight:500;font-size:5.2cqw;letter-spacing:.05em;word-spacing:.2em}
 
-.th-pheras .t-tt{position:relative;top:2cqw}
+/* .th-pheras .t-tt{position:relative;top:2cqw} */
+
+.ovrow{display:flex;width:100vw;height:100svh;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.ovrow::-webkit-scrollbar{display:none}
+.slide{flex:none;width:100vw;height:100svh;scroll-snap-align:center;display:grid;place-items:center}
+.ovdots{position:fixed;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);display:flex;justify-content:center;gap:8px;pointer-events:none}
+.ovdots i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.4);transition:background .2s,transform .2s}
+.ovdots i.on{background:#fff;transform:scale(1.3)}

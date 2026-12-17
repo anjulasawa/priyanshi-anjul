@@ -1,28 +1,35 @@
 /* EDIT ME: celebration cards. Each card = background image + text (HTML). */
 function ev(lb,tt,dt,ds){return (lb?'<div class="t-lb">'+lb+'</div>':'')+'<div class="t-tt">'+tt+'</div><div class="t-dt">'+dt+'</div><div class="t-ds">'+ds+'</div>'}
 var FEST=[
- {k:'kalash',n:'Vinayak Sthapana and Mangal Kalash',bg:'assets/bg-kalash.jpg',top:40,
+ {k:'kalash',n:'Vinayak Sthapana and Mangal Kalash',bg:'assets/bg-kalash.jpg',top:34,
   html:ev('Lord Ganesha’s Blessings','Vinayak Sthapana','08 Feb 2027 · 04:15 PM','Invoking the remover of obstacles to bless this union with endless joy, prosperity, and harmony')+'<div class="t-hr"></div>'+ev('Rajasthani small rituals,<br>big blessing','Mangal Kalash','09 Feb 2027 · 09:15 AM','A vessel of auspicious beginnings, overflowing with love, harmony, and good fortune')},
   {k:'haldi',n:'Braj Utsav',bg:'assets/bg-braj.jpg',top:40,
   html:ev('Strings of Vrindavan','Braj Utsav','09 Feb 2027<br>11:30 AM','Showering the couple with baskets of fresh flower petals to the soulful tunes of Braj bhajans inspired by Vrindavan and Barsana')},
- {k:'mayra',n:'Pihar <span class="hi">की</span> Pehchan',bg:'assets/bg-mayra.jpg',top:40,
+ {k:'mayra',n:'Pihar <span class="hi">की</span> Pehchan',bg:'assets/bg-mayra.jpg',top:36,
   html:ev('Brother’s Love<br>and Sister’s Pride','Pihar <span class="hi">की</span> Pehchan','09 Feb 2027<br>03:15 PM','Woven with heritage, warmth, and maternal blessings, where sibling love meets family tradition.')},
   {k:'sangeet',n:'Nachde <span class="hi">ने</span> Saare',bg:'assets/bg-nachde.jpg',top:34,
   html:ev('Night written in the Stars','Nachde <span class="hi">ने</span> Saare','09 Feb 2027<br>07:00 PM','A night dipped in rhythm, lights & everlasting love from bride and groom’s families and friends')},
- {k:'pheras',n:'Baarat Nikasi and Wedding Pheras',bg:'assets/bg-pheras.jpg',top:34,
-  html:ev('The Royal Arrival','Baarat Nikasi','10 Feb 2027 · 08:15 AM','A joyful journey on Ghodi, moving towards love, blessings and a brand new beginning')+'<div class="t-hr"></div>'+ev('The Final Vows,<br>Wedding Pheras','The Sacred Seven','10 Feb 2027 · 12:15 PM','7 rounds around the ‘Agni’ which represents a specific vow covering food, health, wealth, love, children, long life and eternal friendship')},
+ {k:'pheras',n:'Baarat Nikasi and Wedding Pheras',bg:'assets/bg-pheras.jpg',top:33,
+  html:ev('The Royal Arrival','Baarat Nikasi','10 Feb 2027 · 08:15 AM','A joyful journey on Ghodi, moving towards love, blessings and a brand new beginning')+'<div class="t-hr"></div>'+ev('Final Vows, Wedding Pheras','The Sacred Seven','10 Feb 2027 · 12:15 PM','7 rounds around the ‘Agni’ which represents a specific vow covering food, health, wealth, love, children, long life and eternal friendship')},
  {k:'reception',n:'The Grand Celebration',bg:'assets/bg-grand.jpg',top:36,
-  html:ev('Together forever, starting tonight','Evening of Bliss','10 Feb 2027 · 06:30 PM onwards','Grateful for your love and blessings, we warmly invite you to an evening honoring our marriage')}
+  html:ev('Together forever, starting tonight','Evening of Bliss','10 Feb 2027 · 06:30 PM','Grateful for your love and blessings, we warmly invite you to an evening honoring our marriage')}
 ];
 function fcHTML(f){return '<img class="bgi" src="'+f.bg+'" alt=""><div class="x" style="top:'+f.top+'cqw;left:0;right:0;padding:0 14cqw;gap:0">'+f.html+'</div>'}
 var $=function(s){return document.querySelector(s)};
 var ov=$('#ov'),ovb=$('#ovb'),last;
 function openOv(node){last=document.activeElement;ovb.innerHTML='';ovb.appendChild(node);ov.classList.add('on');ov.setAttribute('aria-hidden','false');ov.querySelector('.cl').focus()}
-function closeOv(){ov.classList.remove('on');ov.setAttribute('aria-hidden','true');if(last)last.focus()}
-ov.addEventListener('click',function(e){if(e.target===ov||e.target.classList.contains('cl')||e.target===ovb)closeOv()});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')closeOv()});
+function closeOv(){document._ovrow=null;ov.classList.remove('on');ov.setAttribute('aria-hidden','true');if(last)last.focus()}
+ov.addEventListener('click',function(e){if(e.target===ov||e.target.classList.contains('cl')||e.target===ovb||e.target.classList.contains('slide')||e.target.classList.contains('ovrow'))closeOv()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')closeOv();var r=document._ovrow;if(r&&(e.key==='ArrowRight'||e.key==='ArrowLeft'))r.scrollBy({left:(e.key==='ArrowRight'?1:-1)*r.clientWidth,behavior:'smooth'})});
+function openFest(i){
+ var row=document.createElement('div');row.className='ovrow';var dots=document.createElement('div');dots.className='ovdots';
+ FEST.forEach(function(f,k){var s=document.createElement('div');s.className='slide';s.setAttribute('aria-label',f.n);s.innerHTML='<div class="fcw"><div class="fc th-'+f.k+'">'+fcHTML(f)+'</div></div>';row.appendChild(s);dots.appendChild(document.createElement('i'))});
+ var wrap=document.createElement('div');wrap.appendChild(row);wrap.appendChild(dots);openOv(wrap);
+ var mark=function(){var n=Math.round(row.scrollLeft/row.clientWidth);Array.prototype.forEach.call(dots.children,function(d,k){d.className=k===n?'on':''})};
+ row.scrollLeft=i*row.clientWidth;mark();row.addEventListener('scroll',mark);
+ document._ovrow=row}
 FEST.forEach(function(f){var d=document.createElement('div');d.className='fcw';d.tabIndex=0;d.setAttribute('role','button');d.setAttribute('aria-label','Open '+f.n+' full screen');d.innerHTML='<div class="fc th-'+f.k+'">'+fcHTML(f)+'</div>';
- var go=function(){var c=d.cloneNode(true);c.removeAttribute('tabindex');openOv(c);requestAnimationFrame(function(){}) };
+ var go=function(){openFest(FEST.indexOf(f))};
  d.onclick=go;d.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}};$('#fest').appendChild(d)});
 /* shloka */
 var words='वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ। निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥'.split(' '),sh=$('#shloka');
