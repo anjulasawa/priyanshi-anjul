@@ -16,4 +16,3 @@ Static site: index.html + css/style.css + js/main.js + assets/ (no build step).
 - Maps and album links: search for share.google and photos.app.goo.gl in index.html
 
 Needs internet for Google Fonts.
-# ladhas-invite
