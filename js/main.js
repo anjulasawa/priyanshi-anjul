@@ -52,6 +52,22 @@ ws.addEventListener('click',function(e){var n=$('#wn').value.trim(),m=$('#wm').v
 /* countdown: target = Baarat Nikasi, 10 Feb 2027, 8:15 am IST (edit the date string to change) */
 (function(){var T=new Date('2027-02-10T12:15:00+05:30').getTime(),el={d:$('#cd-d'),h:$('#cd-h'),m:$('#cd-m'),s:$('#cd-s')};function p(n){return String(n).padStart(2,'0')}
 function tick(){var s=Math.floor(Math.max(0,T-Date.now())/1000);el.d.textContent=p(Math.floor(s/86400));el.h.textContent=p(Math.floor(s%86400/3600));el.m.textContent=p(Math.floor(s%3600/60));el.s.textContent=p(s%60)}tick();setInterval(tick,1000)})();
+/* background music: put your file at assets/music.mp3 */
+(function(){var a=document.getElementById('bgm'),btn=document.getElementById('mbtn'),userMuted=false,wasOn=false;a.volume=.6;
+ function ui(){var on=!a.paused&&!a.muted;btn.classList.toggle('on',on);btn.setAttribute('aria-pressed',String(on));btn.setAttribute('aria-label',on?'Mute music':'Play music')}
+ function play(){a.muted=false;var p=a.play();if(p&&p.then)p.then(ui,ui);ui()}
+ btn.addEventListener('click',function(e){e.stopPropagation();if(a.paused||a.muted){userMuted=false;play()}else{userMuted=true;a.muted=true;ui()}});
+ var arm=function(e){if(btn.contains(e.target))return;if(a.paused&&!userMuted)play();if(!a.paused)['click','touchend','keydown'].forEach(function(t){document.removeEventListener(t,arm)})};
+ ['click','touchend','keydown'].forEach(function(t){document.addEventListener(t,arm,{passive:true})});
+ var sp=document.getElementById('splash');document.body.classList.add('lock');
+ function enter(){if(!sp)return;var s=sp;sp=null;s.classList.add('off');document.body.classList.remove('lock');
+  var c1=document.getElementById('c1');c1.classList.remove('in');void c1.offsetWidth;c1.classList.add('in');setTimeout(function(){s.remove()},900)}
+ if(sp){sp.addEventListener('click',function(){if(!userMuted)play();enter()});sp.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();if(!userMuted)play();enter()}})}
+ var p0=a.play();if(p0&&p0.then)p0.then(function(){ui();enter()},function(){});
+ a.addEventListener('play',ui);a.addEventListener('pause',ui);
+ a.addEventListener('error',function(){btn.hidden=true;enter()});
+ document.addEventListener('visibilitychange',function(){if(document.hidden){wasOn=!a.paused;a.pause()}else if(wasOn&&!userMuted){a.play().catch(function(){})}});
+ ui()})();
 /* reveal on scroll */
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.4});
 document.querySelectorAll('.card').forEach(function(c){io.observe(c)});
