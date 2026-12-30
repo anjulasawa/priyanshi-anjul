@@ -10,7 +10,7 @@ var FEST=[
   {k:'sangeet',n:'Nachde <span class="hi">ने</span> Saare',bg:'assets/bg-nachde.jpg',top:34,
   html:ev('Night written in the Stars','Nachde <span class="hi">ने</span> Saare','09 Feb 2027<br>07:00 PM','A night dipped in rhythm, lights & everlasting love from bride and groom’s families and friends')},
  {k:'pheras',n:'Baarat Nikasi and Wedding Pheras',bg:'assets/bg-pheras.jpg',top:33,
-  html:ev('The Royal Welcome','Arrival of the Groom','10 Feb 2027 · 08:15 AM','All eyes on the entrance- a royal welcome for the groom and his crew')+'<div class="t-hr"></div>'+ev('Final Vows, Wedding Pheras','The Sacred Seven','10 Feb 2027 · 12:15 PM','7 rounds around the ‘Agni’ which represents a specific vow covering food, health, wealth, love, children, long life and eternal friendship')},
+  html:ev('The Royal Welcome','Arrival of the Groom','10 Feb 2027 · 10:15 AM','All eyes on the entrance- a royal welcome for the groom and his crew')+'<div class="t-hr"></div>'+ev('Final Vows, Wedding Pheras','The Sacred Seven','10 Feb 2027 · 12:15 PM','7 rounds around the ‘Agni’ which represents a specific vow covering food, health, wealth, love, children, long life and eternal friendship')},
  {k:'reception',n:'The Grand Celebration',bg:'assets/bg-grand.jpg',top:36,
   html:ev('Together forever, starting tonight','Evening of Bliss','10 Feb 2027 · 06:30 PM','Grateful for your love and blessings, we warmly invite you to an evening honoring our marriage')}
 ];
